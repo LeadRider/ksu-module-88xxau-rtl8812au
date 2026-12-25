@@ -1,0 +1,20 @@
+# KernelSU Module: 88XXau RTL8812AU Auto-load (LH8n)
+
+KernelSU-Next module for **TECNO POVA 5 Pro 5G (LH8n)** that auto-loads `88XXau.ko` for RTL8811AU/RTL8812AU USB Wi‑Fi adapters (NetHunter/monitor mode).
+
+## Target
+- Device: TECNO POVA 5 Pro 5G (LH8n, MT6833)
+- Kernel: `5.10.252-SuiKernel-master-KSUN+`
+- KernelSU: KernelSU-Next
+
+## Install
+Install ZIP via KernelSU-Next Manager, or place this repo contents as `/data/adb/modules/88xxau-rtl8812au/`.
+
+## Source
+- Kernel/driver source: https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter
+- Driver: `drivers/net/wireless/rtl8821au` (CFI/tasklet fix for Linux 5.10 CFI kernels)
+
+## Files
+- `module.prop` — KSU module metadata
+- `service.sh` — loads module on boot
+- `88XXau.ko` — prebuilt driver (arm64, matching kernel vermagic)
