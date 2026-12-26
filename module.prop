@@ -1,9 +1,9 @@
 id=88xxau-rtl8812au
-name=RTL8812AU (88XXau) Auto-load
+name=RTL8812AU Auto-load
 version=1.0
 versionCode=1
 author=SuiKernel / LeadRider
-description=Auto-load 88XXau.ko for RTL8811AU/RTL8812AU USB adapter (NetHunter, LH8n 5.10.252-SuiKernel-KSUN+).
+description=Auto-load 88XXau driver for RTL8812AU/RTL8811AU USB Wi-Fi adapters (NetHunter/monitor mode).
 homepage=https://github.com/LeadRider/ksu-module-88xxau-rtl8812au
 support=https://github.com/LeadRider/ksu-module-88xxau-rtl8812au/issues
 updateJson=https://raw.githubusercontent.com/LeadRider/ksu-module-88xxau-rtl8812au/main/update.json
