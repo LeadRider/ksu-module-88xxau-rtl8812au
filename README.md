@@ -12,7 +12,7 @@ Install ZIP via KernelSU-Next Manager, or place this repo contents as `/data/adb
 
 ## Notes
 - Driver is built for the running vendor-compatible CFI kernel ABI (vendor cfg80211/mac80211 symvers + vendor cfg80211_ops layout).
-- Includes tasklet CFI fix and dump_survey cfg80211_ops layout fix.
+- Includes tasklet CFI fix, dump_survey cfg80211_ops layout fix, and RX/TX tasklet teardown fix for USB disconnect.
 
 ## Source
 - Kernel/driver source: https://github.com/LeadRider/android_kernel_tecno_lh8n_5.10_nethunter
