@@ -2,6 +2,9 @@
 
 KernelSU-Next module for **TECNO POVA 5 Pro 5G (LH8n)** that auto-loads `88XXau.ko` for RTL8811AU/RTL8812AU USB Wi‑Fi adapters (NetHunter/monitor mode).
 
+## Module ID
+- `ksu-88xxau-rtl8812au` (valid KernelSU module ID)
+
 ## Target
 - Device: TECNO POVA 5 Pro 5G (LH8n, MT6833)
 - Kernel: `5.10.252-SuiKernel-master-KSUN+`

@@ -1,3 +1,7 @@
+## 1.3
+- Changed module ID from `88xxau-rtl8812au` to `ksu-88xxau-rtl8812au`: KernelSU requires module IDs to start with a letter (`^[a-zA-Z][a-zA-Z0-9._-]+$`), so the old ID failed KernelSU Manager/`ksud module install`.
+- Module now installs and updates normally through KernelSU Next.
+
 ## 1.2
 - Fixed `cfg80211_ops` ABI layout mismatch with LH8n vendor `cfg80211.ko`: driver now compiled with `CONFIG_NL80211_TESTMODE` so `mgmt_tx`, `set_power_mgmt`, `get_channel`, `set_mac_acl` and other callbacks land at the correct offsets.
 - Eliminates `wiphy_new_nm()` WARN_ON stack traces for `start_p2p_device`/`remain_on_channel` on adapter probe, unbind/bind and reload.
