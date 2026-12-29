@@ -11,6 +11,7 @@ KernelSU-Next module for **TECNO POVA 5 Pro 5G (LH8n)** that auto-loads `88XXau.
 Install ZIP via KernelSU-Next Manager, or place this repo contents as `/data/adb/modules/88xxau-rtl8812au/`.
 
 ## Notes
+- Ops table matches vendor cfg80211 built with `CONFIG_NL80211_TESTMODE=y` (no `wiphy_new_nm` WARN_ON splats).
 - Driver is built for the running vendor-compatible CFI kernel ABI (vendor cfg80211/mac80211 symvers + vendor cfg80211_ops layout).
 - Includes tasklet CFI fix, dump_survey cfg80211_ops layout fix, and RX/TX tasklet teardown fix for USB disconnect.
 
