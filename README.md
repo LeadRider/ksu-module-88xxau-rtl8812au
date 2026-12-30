@@ -58,8 +58,8 @@ Keep the module files together, including `module.prop` and `88XXau.ko`, and ens
 
 The module contains two boot scripts:
 
-- `post-fs-data.sh` — attempts to load `88XXau.ko` during the post-fs-data stage.
-- `service.sh` — waits briefly, checks whether the driver is already loaded, and attempts a fallback load if needed.
+- `post-fs-data.sh` - attempts to load `88XXau.ko` during the post-fs-data stage.
+- `service.sh` - waits briefly, checks whether the driver is already loaded, and attempts a fallback load if needed.
 
 Both scripts check `lsmod` first to avoid loading the driver twice. The driver is loaded with `insmod`; it is not renamed, avoiding a conflict with the phone's built-in MediaTek Wi-Fi interface.
 
