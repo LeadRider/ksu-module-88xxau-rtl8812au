@@ -1,4 +1,4 @@
-# RTL8812AU Auto-load
+# KernelSU Module: RTL8812AU Auto-load
 
 ![LeadRider RTL8812AU Banner](https://raw.githubusercontent.com/LeadRider/ksu-module-88xxau-rtl8812au/main/banner.jpg)
 
